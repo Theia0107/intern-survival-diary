@@ -1,0 +1,10 @@
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+*.log
+
+# 临时/调试文件
+debug*.html
+debug*.js
+test*.js
+*.tmp
