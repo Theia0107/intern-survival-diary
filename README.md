@@ -109,4 +109,4 @@
 
 <img src="assets/demo-calendar.jpg" width="200" alt="日历打卡" /> <img src="assets/demo-book.jpg" width="200" alt="记账统计" /> <img src="assets/demo-smart.jpg" width="200" alt="智能记账" />
 
-> 截图请放在 `assets/` 目录下，命名如上。手机端截取三张即可（`demo-homescreen.jpg` 主屏幕图标为可选）。
+
