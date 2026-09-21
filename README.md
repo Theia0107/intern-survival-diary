@@ -101,7 +101,7 @@
 
 直接用浏览器打开 `index.html`；或部署到任意静态托管（GitHub Pages / CloudStudio 等）。
 
-**Live Demo**：https://8634b178296b4c57921425e204a2e3ae.app.codebuddy.work
+**Live Demo**：theia0107.github.io/intern-survival-diary
 
 > **无需密钥即可使用**：打卡、手动记账、本月 / 累计统计、导出备份、添加到桌面等核心功能均为纯前端实现，打开链接即用，不需要任何 API Key。仅「智能记账」（调用大模型自动识别分类）需在 ⚙️ 设置里填入**你自己的** API Key——因 API 按调用计费，项目不内置密钥；未配置时该项会优雅提示「可手动记账」，不会报错、也不影响其他功能。
 
